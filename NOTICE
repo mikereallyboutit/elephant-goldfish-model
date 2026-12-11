@@ -1,0 +1,20 @@
+Elephant-Goldfish Model (EGM)
+Copyright 2026 Google LLC
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+This repository is a modified fork of
+https://github.com/google/elephant-goldfish-model
+based on upstream commit 4bf67ea.
+
+Changes made by mikereallyboutit, 2026-12-10, to run the package on
+Hermes Agent:
+
+  * plugin.json — added the "$schema" key naming the Agent Plugins 1.0.0
+    schema. Hermes Agent refuses any portable manifest that does not declare
+    it. Nothing else in the file changed.
+  * after-install.md — new file. Post-install notes that Hermes Agent shows
+    after install: skill names, the delegation requirement, the bundled
+    resource paths, and the reviewer-isolation limit.
+
+No other file differs from upstream commit 4bf67ea.

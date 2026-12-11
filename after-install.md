@@ -1,5 +1,9 @@
 # Elephant-Goldfish Model on Hermes Agent
 
+> Unofficial fork of Google's [Elephant-Goldfish Model](https://github.com/google/elephant-goldfish-model),
+> Apache-2.0, not an officially supported Google product. See `NOTICE` for
+> what this fork changes.
+
 EGM is installed as a portable Agent Plugins package. Its eight skills are
 registered in this profile and appear in the agent's skill list:
 
